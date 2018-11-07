@@ -9,9 +9,11 @@
 
 ![Ejecutar Instalador](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Instalacion%20.Net%20Core/Ejecutar%20instalador.PNG)
 
+
 2. Esperar proceso de instalación
 
 ![Esperar instalacion](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Instalacion%20.Net%20Core/Esperar%20instalacion.PNG)
+
 
 3. Instalación exitosa!
 
