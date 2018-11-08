@@ -9,7 +9,8 @@ Ejecutar de la siguiente manera:
 
 1. Abrir la consola de comandos, para windows seria msdos (cmd) y para linux seria su shell correspondiente.
 
-![Consola de comandos](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Instalacion%20.Net%20Core/Consola%20de%20comandos.PNG)
+![Consola de comandos](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Consola%20de%20comandos.PNG)
 
 2. Siguiente paso es posicionarse en la ubicacion para descargar el proyecto, como por ejemplo en mi caso seria la carpeta projects (cd projects) y descargar el proyecto ejecutando "git clone https://github.com/JorgeNiebla/ServiciosSOAP.git".
 
+![Descargar proyecto](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Descargar%20proyecto.PNG)
