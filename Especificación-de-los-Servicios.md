@@ -23,6 +23,19 @@ Dado que es un servicios SOAP el cabecero "Content-Type: application/xml" es nec
     </s:Body>
 </s:Envelope>
 ```
+La respuesta:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<s:Envelope xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:s="http://www.w3.org/2003/05/soap-envelope">
+    <s:Body>
+        <EnviarMensajeResponse xmlns="http://tempuri.org/">
+            <EnviarMensajeResult>hola</EnviarMensajeResult>
+        </EnviarMensajeResponse>
+    </s:Body>
+</s:Envelope>
+```
+
 ### CalcularPedido
 Calcula los impuestos considerando un 16% de iva en todos los productos, ademas de calcular el subtotal (sin iva) y total (con iva) de los productos.
 
