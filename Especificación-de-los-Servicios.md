@@ -39,7 +39,7 @@ La respuesta:
 ### CalcularPedido
 Calcula los impuestos considerando un 16% de iva de un listado de productos proporcionado, ademas de calcular el subtotal (sin iva) y total (con iva).
 
-Considerando que el producto tiene un precio y la cantidad, se debe calcular el subtotal multiplicando estos (cantidad*precio), calcular su impuesto (cantidad*precio*.16), y finalmente realizar la sumatoria de todos los productos para calcular el total.
+Considerando que el producto tiene un precio y la cantidad, se debe calcular el subtotal multiplicando estos (cantidad * precio), calcular su impuesto (cantidad * precio * .16), y finalmente realizar la sumatoria de todos los productos para calcular el total.
 
 Ejemplo para probar el servicio:
 
