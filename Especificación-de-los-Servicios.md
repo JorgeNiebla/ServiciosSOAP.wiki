@@ -6,7 +6,7 @@ Los servicios disponibles son los siguientes:
 * CalcularPedido
 
 ### EnviarMensaje 
-Regresa el parametro de entrada, por lo tanto requiere un parametro de entrada
+Regresa el parametro de entrada, por lo tanto requiere un parametro de entrada.
 
 Un ejemplo para probar el servicio:
 
@@ -24,3 +24,6 @@ Dado que es un servicios SOAP el cabecero "Content-Type: application/xml" es nec
 </s:Envelope>
 ```
 ### CalcularPedido
+Realiza un calculo de acuerdo a los productos proporcionados.
+
+
