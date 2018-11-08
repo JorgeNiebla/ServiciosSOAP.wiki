@@ -18,3 +18,7 @@ Ejecutar de la siguiente manera:
 3. Una vez descargado el proyecto, procedemos a ejecutar los paquetes compilados posicionandonos en el proyecto (ServiciosSOAP) desde la consola de comandos y posteriormente en la carpeta de "Ejecutables".
 
 ![Ubicar Ejecutables](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Ubicar%20Ejecutables.PNG)
+
+4. Corremos el servidor (ServiciosSOAP.dll) ejecutando desde la consola "dotnet ServiciosSOAP.dll"
+
+![Correr servidor](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Correr%20servidor.PNG)
