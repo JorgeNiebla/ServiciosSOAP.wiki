@@ -48,3 +48,19 @@ Calcula los impuestos considerando un 16% de iva en todos los productos, ademas 
     </s:Body>
 </s:Envelope>
 ```
+La respuesta sería:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<s:Envelope xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:s="http://www.w3.org/2003/05/soap-envelope">
+    <s:Body>
+        <CalcularPedidoResponse xmlns="http://tempuri.org/">
+            <CalcularPedidoResult xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+                <Impuestos>29.92</Impuestos>
+                <SubTotal>187.0</SubTotal>
+                <Total>216.92</Total>
+            </CalcularPedidoResult>
+        </CalcularPedidoResponse>
+    </s:Body>
+</s:Envelope>
+```
