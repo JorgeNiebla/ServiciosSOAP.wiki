@@ -39,6 +39,8 @@ La respuesta:
 ### CalcularPedido
 Calcula los impuestos considerando un 16% de iva en todos los productos, ademas de calcular el subtotal (sin iva) y total (con iva) de los productos.
 
+Considerando que el producto tiene un precio y la cantidad, se debe calcular el subtotal considerando la cantidad y sobre este mismo calcular el impuesto, y así realizar la sumatoria de todos los productos para calcular el total.
+
 Ejemplo para probar el servicio:
 
 `curl -X POST  http://localhost:5000/Services.asmx -H "Content-Type: application/xml" -d "<s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><CalcularPedido  xmlns=\"http://tempuri.org/\"><inputModel><Productos><Producto><Cantidad>10</Cantidad><NombreProducto>Coca Cola</NombreProducto><PrecioUnitario>12.7</PrecioUnitario></Producto><Producto><Cantidad>5</Cantidad><NombreProducto>Pepsi</NombreProducto><PrecioUnitario>12</PrecioUnitario></Producto></Productos></inputModel></CalcularPedido></s:Body></s:Envelope>"`
