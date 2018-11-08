@@ -2,7 +2,7 @@ Bienvenido al proyecto de ejemplo de Servicios SOAP
 
 Para correr los servicios soap, son necesarios los siguientes paquetes:
 
-* .Net Core Runtime -> https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Instalaci%C3%B3n-de-.Net-Core
+* .Net Core Runtime -> [Instalación de .Net Core Runtime](https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Instalaci%C3%B3n-de-.Net-Core)
 * Git
 
 Ejecutar de la siguiente manera:
