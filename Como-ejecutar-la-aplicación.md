@@ -23,7 +23,7 @@ Ejecutar de la siguiente manera:
 
 ![Correr servidor](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Correr%20servidor.PNG)
 
-5. Y para comprobar que nuestros servicios están corriendo satisfactoriamente, corremos el cliente abriendo otra consola de comandos y posicionándonos en la carpeta de "Ejecutables" para posteriormente correrlo con el comando "dotnet Cliente/Cliente.dll"
+5. Finalmente para comprobar que nuestros servicios están corriendo satisfactoriamente, corremos el cliente abriendo otra consola de comandos y posicionándonos en la carpeta de "Ejecutables" para posteriormente correrlo con el comando "dotnet Cliente/Cliente.dll"
 
 ![Correr cliente](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Correr%20cliente.PNG)
 
