@@ -1,4 +1,4 @@
-# Como ejecutar la aplicación
+# Pasos para ejecutar la aplicación
 
 Para correr los servicios soap, son necesarios los siguientes paquetes:
 
