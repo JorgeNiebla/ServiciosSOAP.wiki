@@ -11,11 +11,11 @@ Ejecutar de la siguiente manera:
 
 ![Consola de comandos](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Consola%20de%20comandos.PNG)
 
-2. Siguiente paso es posicionarse en la ubicacion para descargar el proyecto, como por ejemplo en mi caso seria la carpeta projects (cd projects) y descargar el proyecto ejecutando "git clone https://github.com/JorgeNiebla/ServiciosSOAP.git".
+2. Siguiente paso es posicionarse en la ubicación para descargar el proyecto, como por ejemplo en mi caso sería la carpeta projects (cd projects) y descargar el proyecto ejecutando "git clone https://github.com/JorgeNiebla/ServiciosSOAP.git".
 
 ![Descargar proyecto](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Descargar%20proyecto.PNG)
 
-3. Una vez descargado el proyecto, procedemos a ejecutar los paquetes compilados posicionandonos en el proyecto (ServiciosSOAP) desde la consola de comandos y posteriormente en la carpeta de "Ejecutables".
+3. Una vez descargado el proyecto, procedemos a ejecutar los paquetes compilados posicionándonos en el proyecto (ServiciosSOAP) desde la consola de comandos y posteriormente en la carpeta de "Ejecutables".
 
 ![Ubicar Ejecutables](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Ubicar%20Ejecutables.PNG)
 
@@ -23,6 +23,8 @@ Ejecutar de la siguiente manera:
 
 ![Correr servidor](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Correr%20servidor.PNG)
 
-5. Y para comprobar que nuestros servicios estan corriendo satisfactoriamente, corremos el cliente abriendo otra consola de comandos y posicionandonos en la carpeta de "Ejecutables" para posteriormente correrlo con el comando "dotnet Cliente/Cliente.dll"
+5. Y para comprobar que nuestros servicios están corriendo satisfactoriamente, corremos el cliente abriendo otra consola de comandos y posicionándonos en la carpeta de "Ejecutables" para posteriormente correrlo con el comando "dotnet Cliente/Cliente.dll"
 
 ![Correr cliente](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Correr%20cliente.PNG)
+
+Para ver información de los servicios, seguir la siguiente página [https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Especificaci%C3%B3n-de-los-Servicios](Especificación de los Servicios)
