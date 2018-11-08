@@ -1,4 +1,4 @@
-Bienvenido al proyecto de ejemplo de Servicios SOAP
+# Como ejecutar la aplicación
 
 Para correr los servicios soap, son necesarios los siguientes paquetes:
 
