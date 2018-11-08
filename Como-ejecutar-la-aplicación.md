@@ -1,6 +1,6 @@
 Bienvenido al proyecto de ejemplo de Servicios SOAP
 
-Para levantar los servicios soap, son necesarios los siguientes paquetes:
+Para correr los servicios soap, son necesarios los siguientes paquetes:
 
 * .Net Core Runtime -> https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Instalaci%C3%B3n-de-.Net-Core
 * Git
