@@ -6,7 +6,7 @@ Los servicios disponibles son los siguientes:
 * CalcularPedido
 
 ### EnviarMensaje 
-Requiere un mensaje como parametro de entrada y regresa el mismo mensaje.
+Regresa el parametro de entrada, por lo tanto requiere un parametro de entrada
 
 Un ejemplo para probar el servicio:
 
