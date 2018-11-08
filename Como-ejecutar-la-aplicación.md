@@ -1,0 +1,15 @@
+Bienvenido al proyecto de ejemplo de Servicios SOAP
+
+Para levantar los servicios soap, son necesarios los siguientes paquetes:
+
+* .Net Core Runtime -> https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Instalaci%C3%B3n-de-.Net-Core
+* Git
+
+Ejecutar de la siguiente manera:
+
+1. Abrir la consola de comandos, para windows seria msdos (cmd) y para linux seria su shell correspondiente.
+
+![Consola de comandos](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Instalacion%20.Net%20Core/Consola%20de%20comandos.PNG)
+
+2. Siguiente paso es posicionarse en la ubicacion para descargar el proyecto, como por ejemplo en mi caso seria la carpeta projects (cd projects) y descargar el proyecto ejecutando "git clone https://github.com/JorgeNiebla/ServiciosSOAP.git".
+
