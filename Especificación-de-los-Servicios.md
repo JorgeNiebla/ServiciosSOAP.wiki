@@ -8,11 +8,11 @@ Los servicios disponibles son los siguientes:
 ### EnviarMensaje 
 Regresa el parametro de entrada, por lo tanto requiere un parametro de entrada.
 
-Un ejemplo para probar el servicio:
+Ejemplo para probar el servicio:
 
 `curl -X POST http://localhost:5000/Services.asmx -H "Content-Type: application/xml" -d "<s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><EnviarMensaje xmlns=\"http://tempuri.org/\"><mensaje>hola</mensaje></EnviarMensaje></s:Body></s:Envelope>"`
 
-Dado que es un servicios SOAP el cabecero "Content-Type: application/xml" es necesario, ademas de requerir enviarse con metodo POST y con cuerpo:
+Dado que es un servicios SOAP el cabecero "Content-Type: application/xml" es necesario, ademas de requerir enviar la petición con metodo POST y con cuerpo:
 
 ```xml
 <s:Envelope xmlns:s="http://www.w3.org/2003/05/soap-envelope">
@@ -25,6 +25,12 @@ Dado que es un servicios SOAP el cabecero "Content-Type: application/xml" es nec
 ```
 ### CalcularPedido
 Calcula los impuestos considerando un 16% de iva en todos los productos, ademas de calcular el subtotal (sin iva) y total (con iva) de los productos.
+
+Ejemplo para probar el servicio:
+
+`curl -X POST  http://localhost:5000/Services.asmx -H "Content-Type: application/xml" -d "<s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\"><s:Body><CalcularPedido  xmlns=\"http://tempuri.org/\"><inputModel><Productos><Producto><Cantidad>10</Cantidad><NombreProducto>Coca Cola</NombreProducto><PrecioUnitario>12.7</PrecioUnitario></Producto><Producto><Cantidad>5</Cantidad><NombreProducto>Pepsi</NombreProducto><PrecioUnitario>12</PrecioUnitario></Producto></Productos></inputModel></CalcularPedido></s:Body></s:Envelope>"`
+
+Como ya comentamos en el anterior servicio es necesario el cabecero "Content-Type: application/xml", ademas de requerir enviar la petición con metodo POST, y en este caso el cuerpo sería:
 
 ```xml
 <s:Envelope xmlns:s="http://www.w3.org/2003/05/soap-envelope">
