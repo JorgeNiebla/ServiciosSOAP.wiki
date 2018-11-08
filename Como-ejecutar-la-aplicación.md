@@ -27,4 +27,4 @@ Ejecutar de la siguiente manera:
 
 ![Correr cliente](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Correr%20cliente.PNG)
 
-Para ver información de los servicios, seguir la siguiente página [https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Especificaci%C3%B3n-de-los-Servicios](Especificación de los Servicios)
+Para ver información de los servicios, seguir la siguiente página [Especificación de los Servicios](https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Especificaci%C3%B3n-de-los-Servicios)
