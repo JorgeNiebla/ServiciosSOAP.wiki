@@ -14,3 +14,7 @@ Ejecutar de la siguiente manera:
 2. Siguiente paso es posicionarse en la ubicacion para descargar el proyecto, como por ejemplo en mi caso seria la carpeta projects (cd projects) y descargar el proyecto ejecutando "git clone https://github.com/JorgeNiebla/ServiciosSOAP.git".
 
 ![Descargar proyecto](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Descargar%20proyecto.PNG)
+
+3. Una vez descargado el proyecto, procedemos a ejecutar los paquetes compilados posicionandonos en el proyecto desde la consola de comandos y posteriormente en la carpeta de "Ejecutables".
+
+![Ubicar Ejecutables](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Ubicar%20Ejecutables.PNG)
