@@ -15,6 +15,6 @@ Ejecutar de la siguiente manera:
 
 ![Descargar proyecto](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Descargar%20proyecto.PNG)
 
-3. Una vez descargado el proyecto, procedemos a ejecutar los paquetes compilados posicionandonos en el proyecto desde la consola de comandos y posteriormente en la carpeta de "Ejecutables".
+3. Una vez descargado el proyecto, procedemos a ejecutar los paquetes compilados posicionandonos en el proyecto (ServiciosSOAP) desde la consola de comandos y posteriormente en la carpeta de "Ejecutables".
 
 ![Ubicar Ejecutables](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Ubicar%20Ejecutables.PNG)
