@@ -5,6 +5,8 @@ Para correr los servicios soap, son necesarios los siguientes paquetes:
 * .Net Core Runtime -> [Instalación de .Net Core Runtime](https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Instalaci%C3%B3n-de-.Net-Core)
 * Git
 
+La versión utilizada de SOAP es las 1.2.
+
 Ejecutar de la siguiente manera:
 
 1. Abrir la consola de comandos, para windows seria msdos (cmd) y para linux seria su shell correspondiente.
@@ -23,10 +25,10 @@ Ejecutar de la siguiente manera:
 
 ![Correr servidor](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Correr%20servidor.PNG)
 
-5. Finalmente para comprobar que nuestros servicios están corriendo exitosamente, corremos el cliente abriendo otra consola de comandos y posicionándonos en la carpeta de "Ejecutables" para posteriormente correrlo con el comando "dotnet Cliente/Cliente.dll"
+5. Finalmente para comprobar que nuestros servicios están corriendo exitosamente, corremos el cliente abriendo otra consola de comandos y posicionándonos en la carpeta de "Ejecutables" para posteriormente correrlo con el comando "dotnet Cliente/Cliente.dll".
 
 ![Correr cliente](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Correr%20cliente.PNG)
 
-Notas Importantes: la versión utilizada de SOAP es las 1.2, los ejecutables/compilados son portables por lo que no deberia existir algun problema ejecutandolos independientemente del SO, ya sea windows, linux o macOs.
+Nota Importante: los ejecutables/compilados son portables por lo que no deberia existir algun problema ejecutandolos independientemente del SO, ya sea windows, linux o macOs.
 
 Para ver información de los servicios, por favor seguir la siguiente página [Especificación de los Servicios](https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Especificaci%C3%B3n-de-los-Servicios)
