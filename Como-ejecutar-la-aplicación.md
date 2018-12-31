@@ -27,6 +27,6 @@ Ejecutar de la siguiente manera:
 
 ![Correr cliente](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Correr%20cliente.PNG)
 
-Nota Importante: los ejecutables/compilados son portables por lo que no deberia existir algun problema ejecutandolos independientemente del SO, ya sea windows, linux o macOs.
+Notas Importantes: la versión utilizada de SOAP es las 1.2, los ejecutables/compilados son portables por lo que no deberia existir algun problema ejecutandolos independientemente del SO, ya sea windows, linux o macOs.
 
 Para ver información de los servicios, por favor seguir la siguiente página [Especificación de los Servicios](https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Especificaci%C3%B3n-de-los-Servicios)
