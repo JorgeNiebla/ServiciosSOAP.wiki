@@ -7,14 +7,12 @@
 
 1. Ejecutar Instalador, importante marcar el recuadro para aceptar los términos y condiciones.
 
-![Ejecutar Instalador](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Instalacion%20.Net%20Core/Ejecutar%20instalador.PNG)
-
+![Ejecutar Instalador](https://raw.githubusercontent.com/JorgeNiebla/ClienteWSDL/master/Documentacion/Instalacion%20.Net%20Core/Paso1.PNG)
 
 2. Esperar proceso de instalación
 
-![Esperar instalacion](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Instalacion%20.Net%20Core/Esperar%20instalacion.PNG)
-
+![Esperar Instalación](https://raw.githubusercontent.com/JorgeNiebla/ClienteWSDL/master/Documentacion/Instalacion%20.Net%20Core/Paso1-1.PNG)
 
 3. Instalación exitosa!
 
-![Instalación exitosa!](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Instalacion%20.Net%20Core/Instalacion%20exitosa.PNG)
+![Instalación Exitosa](https://raw.githubusercontent.com/JorgeNiebla/ClienteWSDL/master/Documentacion/Instalacion%20.Net%20Core/Paso2.PNG)
